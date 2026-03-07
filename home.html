@@ -1,11 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    <p>i am home</p>
-</body>
+    <!-- daisy ui cdn  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- tailwind cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome cdn  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="bg-[#F4F5F7] h-[100vh]">
+    <div class="bg-white max-w-lg mx-auto rounded-b-xl">
+      <!-- navbar related code  -->
+      <div
+        class="max-w-xl mx-auto bg-white min-h-[70px] flex justify-between items-center px-4"
+      >
+        <div class="flex justify-center items-center">
+          <img src="./assets/payoo.png" class="h-[50px] w-[50px]" alt="" />
+          <div class="ml-3">
+            <h1 class="font-bold"><span>$</span>45000</h1>
+            <p class="text-gray-400">Available Balance</p>
+          </div>
+        </div>
+
+        <button class="btn text-gray-400">
+          <i
+            class="fa-solid fa-arrow-right-from-bracket rotate-180 text-gray-600"
+          ></i>
+          logout
+        </button>
+      </div>
+      <hr class="max-w-xl mx-auto border-gray-300" />
+
+      <!-- banner related code here  -->
+      <div class="max-w-lg mx-auto mt-5 p-3">
+        <h2 class="font-bold">🔥 Welcome to Payooo!</h2>
+        <p class="text-gray-500">
+          Enjoy easy and convenient financial services with us. Cash out charge
+          is low and be a happy customer .
+        </p>
+      </div>
+      <!-- feature section code here  -->
+      <div class="min-h-[250px] grid grid-cols-3 gap-5 p-3">
+        <div class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center">
+          <img src="./assets/wallet1.png" class="mx-auto" alt="" />
+          <h2 class="font-semibold">Add money</h2>
+        </div>
+        <div class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center">
+          <img src="./assets/send1.png" class="mx-auto" alt="" />
+          <h2 class="font-semibold">Cashout</h2>
+        </div>
+        <div class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center">
+          <img src="./assets/money1.png" class="mx-auto" alt="" />
+          <h2 class="font-semibold">Transfer Money</h2>
+        </div>
+        <div class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center">
+          <img src="./assets/bonus1.png" class="mx-auto" alt="" />
+          <h2 class="font-semibold">Get Bonus</h2>
+        </div>
+        <div class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center">
+          <img src="./assets/purse1.png" class="mx-auto" alt="" />
+          <h2 class="font-semibold">Pay Bill</h2>
+        </div>
+        <div class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center">
+          <img src="./assets/transaction1.png" class="mx-auto" alt="" />
+          <h2 class="font-semibold">Transactions</h2>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
