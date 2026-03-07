@@ -35,7 +35,7 @@
           </div>
         </div>
 
-        <button class="btn text-gray-400">
+        <button id="logout" class="btn text-gray-400">
           <i
             class="fa-solid fa-arrow-right-from-bracket rotate-180 text-gray-600"
           ></i>
@@ -56,38 +56,42 @@
       <div class="min-h-[250px] grid grid-cols-3 gap-5 p-3">
         <div
           id="addMoney"
-          class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
+          class="cards border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
         >
           <img src="./assets/wallet1.png" class="mx-auto" alt="" />
           <h2 class="font-semibold">Add money</h2>
         </div>
         <div
           id="cashOut"
-          class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
+          class="cards border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
         >
           <img src="./assets/send1.png" class="mx-auto" alt="" />
           <h2 class="font-semibold">Cash out</h2>
         </div>
         <div
-          class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
+          id="transferMoney"
+          class="cards border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
         >
           <img src="./assets/money1.png" class="mx-auto" alt="" />
           <h2 class="font-semibold">Transfer Money</h2>
         </div>
         <div
-          class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
+          id="getBonus"
+          class="cards border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
         >
           <img src="./assets/bonus1.png" class="mx-auto" alt="" />
           <h2 class="font-semibold">Get Bonus</h2>
         </div>
         <div
-          class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
+          id="payBill"
+          class="cards border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
         >
           <img src="./assets/purse1.png" class="mx-auto" alt="" />
           <h2 class="font-semibold">Pay Bill</h2>
         </div>
         <div
-          class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
+          id="Transactions"
+          class="cards border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
         >
           <img src="./assets/transaction1.png" class="mx-auto" alt="" />
           <h2 class="font-semibold">Transactions</h2>
@@ -95,7 +99,7 @@
       </div>
     </div>
 
-    <div class="max-w-lg mx-auto mt-5">
+    <div class="max-w-lg mx-auto">
       <!-- add money  -->
       <div id="add-money">
         <h1 class="font-bold py-4">Add money</h1>
@@ -116,8 +120,8 @@
             <label class="font-semibold" for="">Bank Account Number</label>
             <input
               id="bankAccNum"
-              type="text"
-              placeholder="phoEnter 11 digit account number"
+              type="number"
+              placeholder="Enter 11 digit account number"
               class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
             />
           </div>
@@ -125,7 +129,7 @@
             <label class="font-semibold" for="">Amount to Add</label>
             <input
               id="moneyAmount"
-              type="text"
+              type="number"
               placeholder="Add Amount to withdraw"
               class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
             />
@@ -134,13 +138,13 @@
             <label class="font-semibold" for="">Pin Number</label>
             <input
               id="pinNumber"
-              type="text"
+              type="number"
               placeholder="Enter 4 digit pin number"
               class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
             />
           </div>
           <button
-            id="addMoneybtn"
+            id="addMoney-btn"
             class="btn bg-[#0874F2] text-white w-full mt-3 rounded-3xl"
           >
             Add Money
@@ -156,7 +160,7 @@
             <label class="font-semibold" for="">Agent Number</label>
             <input
               id="agentNum"
-              type="text"
+              type="number"
               placeholder="Enter 11 digit number"
               class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
             />
@@ -165,7 +169,7 @@
             <label class="font-semibold" for="">Amount</label>
             <input
               id="cashoutMoney"
-              type="text"
+              type="number"
               placeholder="Add Amount to withdraw"
               class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
             />
@@ -174,19 +178,43 @@
             <label class="font-semibold" for="">Pin Number</label>
             <input
               id="cashoutpin"
-              type="text"
+              type="number"
               placeholder="Enter 4 digit pin number"
               class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
             />
           </div>
           <button
-            id="cashOutbtn"
+            id="cashOut-btn"
             class="btn bg-[#0874F2] text-white w-full mt-3 rounded-3xl"
           >
             cash out Money
           </button>
         </div>
       </div>
+
+      <!-- transfer money  -->
+      <div id="transfer-money" style="display: none">
+        <h1 class="font-bold py-4">transfer money</h1>
+      </div>
+      <!-- get bonus  -->
+      <div id="get-bonus" style="display: none">
+        <h1 class="font-bold py-4">get bonus</h1>
+      </div>
+      <!-- pay bill  -->
+      <div id="pay-bill" style="display: none">
+        <h1 class="font-bold py-4">pay bill</h1>
+      </div>
+      <!--Transactions  -->
+      <div id="Transactions-list" style="display: none">
+        <div class="flex justify-between items-center">
+          <h1 class="font-bold py-4">Transactions</h1>
+          <p class="text-[#08080880]">View All</p>
+        </div>
+          <div id="transaction-container">
+           
+          </div>
+      </div>
+  
     </div>
     <script src="./home.js"></script>
   </body>
