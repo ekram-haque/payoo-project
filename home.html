@@ -55,16 +55,18 @@
       <!-- feature section code here  -->
       <div class="min-h-[250px] grid grid-cols-3 gap-5 p-3">
         <div
+          id="addMoney"
           class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
         >
           <img src="./assets/wallet1.png" class="mx-auto" alt="" />
           <h2 class="font-semibold">Add money</h2>
         </div>
         <div
+          id="cashOut"
           class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
         >
           <img src="./assets/send1.png" class="mx-auto" alt="" />
-          <h2 class="font-semibold">Cashout</h2>
+          <h2 class="font-semibold">Cash out</h2>
         </div>
         <div
           class="border border-gray-400 text-center p-3 rounded-xl justify-center flex flex-col items-center"
@@ -94,50 +96,96 @@
     </div>
 
     <div class="max-w-lg mx-auto mt-5">
-      <h1 class="font-bold py-4">Add money</h1>
-      <div class="bg-white p-3 rounded-xl">
-        <div>
-          <label class="font-semibold " for="">select a bank</label>
-          <select id="bankName" class="select bg-[#F4F5F7] mt-3 w-full rounded-3xl">
-            <option disabled selected>Pick a bank</option>
-            <option>ab bank</option>
-            <option>city bank</option>
-            <option>islami bank</option>
-          </select>
+      <!-- add money  -->
+      <div id="add-money">
+        <h1 class="font-bold py-4">Add money</h1>
+        <div class="bg-white p-3 rounded-xl">
+          <div>
+            <label class="font-semibold" for="">select a bank</label>
+            <select
+              id="bankName"
+              class="select bg-[#F4F5F7] mt-3 w-full rounded-3xl"
+            >
+              <option disabled selected>Pick a bank</option>
+              <option>ab bank</option>
+              <option>city bank</option>
+              <option>islami bank</option>
+            </select>
+          </div>
+          <div class="flex flex-col justify-center mt-5">
+            <label class="font-semibold" for="">Bank Account Number</label>
+            <input
+              id="bankAccNum"
+              type="text"
+              placeholder="phoEnter 11 digit account number"
+              class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
+            />
+          </div>
+          <div class="flex flex-col justify-center mt-5">
+            <label class="font-semibold" for="">Amount to Add</label>
+            <input
+              id="moneyAmount"
+              type="text"
+              placeholder="Add Amount to withdraw"
+              class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
+            />
+          </div>
+          <div class="flex flex-col justify-center mt-5">
+            <label class="font-semibold" for="">Pin Number</label>
+            <input
+              id="pinNumber"
+              type="text"
+              placeholder="Enter 4 digit pin number"
+              class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
+            />
+          </div>
+          <button
+            id="addMoneybtn"
+            class="btn bg-[#0874F2] text-white w-full mt-3 rounded-3xl"
+          >
+            Add Money
+          </button>
         </div>
-             <div class="flex flex-col justify-center  mt-5">
-        <label class="font-semibold" for="">Bank Account Number</label>
-        <input
-          id="bankAccNum"
-          type="text"
-          placeholder="phoEnter 11 digit account number"
-          class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
-        />
       </div>
-             <div class="flex flex-col justify-center  mt-5">
-        <label class="font-semibold" for="">Amount to Add</label>
-        <input
-          id="moneyAmount"
-          type="text"
-          placeholder="Add Amount to withdraw"
-          class="input bg-[#F4F5F7] mt-3 w-full  rounded-3xl"
-        />
-      </div>
-             <div class="flex flex-col justify-center  mt-5">
-        <label class="font-semibold" for="">Pin Number</label>
-        <input
-          id="pinNumber"
-          type="text"
-          placeholder="Enter 4 digit pin number"
-          class="input bg-[#F4F5F7] mt-3 w-full  rounded-3xl"
-        />
-      </div>
-       <button
-        id="addMoneybtn"
-        class="btn bg-[#0874F2] text-white w-full mt-3 rounded-3xl"
-      >
-        Add Money
-      </button>
+
+      <!-- cash out  -->
+      <div id="cash-out" style="display: none">
+        <h1 class="font-bold py-4">cash out</h1>
+        <div class="bg-white p-3 rounded-xl">
+          <div class="flex flex-col justify-center mt-5">
+            <label class="font-semibold" for="">Agent Number</label>
+            <input
+              id="agentNum"
+              type="text"
+              placeholder="Enter 11 digit number"
+              class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
+            />
+          </div>
+          <div class="flex flex-col justify-center mt-5">
+            <label class="font-semibold" for="">Amount</label>
+            <input
+              id="cashoutMoney"
+              type="text"
+              placeholder="Add Amount to withdraw"
+              class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
+            />
+          </div>
+          <div class="flex flex-col justify-center mt-5">
+            <label class="font-semibold" for="">Pin Number</label>
+            <input
+              id="cashoutpin"
+              type="text"
+              placeholder="Enter 4 digit pin number"
+              class="input bg-[#F4F5F7] mt-3 w-full rounded-3xl"
+            />
+          </div>
+          <button
+            id="cashOutbtn"
+            class="btn bg-[#0874F2] text-white w-full mt-3 rounded-3xl"
+          >
+            cash out Money
+          </button>
+        </div>
       </div>
     </div>
     <script src="./home.js"></script>
